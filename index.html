@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROUNIMADI - Universidad Madrid Internacional</title>
+    <meta name="description" content="PROUNIMADI - Promotora de la futura Universidad Madrid Internacional (UNIMADI). El futuro de la universidad comienza aquí.">
+    
+    <!-- Fuentes y estilos -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Iconos (remplazo ligero para iconos descriptivos) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Barra de progreso de lectura -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Navegación Sticky -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo-link">
+                <img src="assets/logo.png" alt="Logotipo UNIMADI" class="nav-logo">
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link active">Inicio</a></li>
+                <li><a href="#proyecto" class="nav-link">El proyecto</a></li>
+                <li><a href="#promotores" class="nav-link">Promotores</a></li>
+                <li><a href="#areas" class="nav-link">Áreas de estudio</a></li>
+                <li><a href="#investigacion" class="nav-link">Investigación</a></li>
+                <li><a href="#alumnado" class="nav-link">Alumnado</a></li>
+                <li><a href="#principios" class="nav-link">Principios</a></li>
+                <li><a href="#futuro" class="nav-link">Futuro</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 4. HERO / PORTADA -->
+    <header id="hero" class="hero-section">
+        <div class="hero-bg-elements"></div>
+        <div class="hero-content">
+            <img src="assets/logo.png" alt="Logotipo UNIMADI Gran Formato" class="hero-logo hero-anim delay-1">
+            <h2 class="hero-subtitle hero-anim delay-2">PROUNIMADI <br> Promotora de la Universidad Madrid Internacional</h2>
+            <h1 class="hero-title hero-anim delay-3">El futuro de la universidad comienza aquí</h1>
+            <p class="hero-text hero-anim delay-4">Un proyecto universitario basado en la excelencia académica, la investigación, la innovación y el compromiso con la sociedad.</p>
+            <div class="hero-buttons hero-anim delay-5">
+                <a href="#proyecto" class="btn btn-outline">CONOCE EL PROYECTO</a>
+                <a href="#futuro" class="btn btn-primary">LA FUTURA UNIMADI</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 6. SECCIÓN "EL PROYECTO" -->
+    <section id="proyecto" class="section timeline-section">
+        <div class="container reveal">
+            <h2 class="section-title">El Proyecto</h2>
+            <p class="section-desc">PROUNIMADI nace como promotora de un proyecto para la creación de una futura universidad: UNIMADI — Universidad Madrid Internacional.</p>
+            
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <h3>IDEA</h3>
+                </div>
+                <div class="timeline-line reveal"></div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <h3>PROMOTORES</h3>
+                </div>
+                <div class="timeline-line reveal"></div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <h3>PROYECTO ACADÉMICO</h3>
+                </div>
+                <div class="timeline-line reveal"></div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <h3>INVESTIGACIÓN</h3>
+                </div>
+                <div class="timeline-line reveal"></div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <h3>COMUNIDAD UNIVERSITARIA</h3>
+                </div>
+                <div class="timeline-line reveal"></div>
+                <div class="timeline-item reveal highlight">
+                    <div class="timeline-dot"></div>
+                    <h3>UNIMADI</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. SECCIÓN "LOS PROMOTORES" -->
+    <section id="promotores" class="section bg-dark">
+        <div class="container">
+            <h2 class="section-title text-white reveal">Los Promotores</h2>
+            <p class="section-desc text-white reveal">PROUNIMADI nace por la convergencia de dos grandes grupos comprometidos con el futuro académico.</p>
+
+            <div class="promotores-container">
+                <!-- Bloque 1 -->
+                <div class="promotor-card left-card reveal-left">
+                    <h3>Comunidad Académica</h3>
+                    <p>Un grupo de docentes procedentes de la universidad pública (Rectores, Vicerrectores, Decanos, cargos públicos, investigadores).</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="counter" data-target="100">0</span><span>+</span>
+                            <p>Sexenios de investigación</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="counter" data-target="110">0</span><span>+</span>
+                            <p>PDI comprometidos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Conexión Central Animada -->
+                <div class="promotores-connection reveal">
+                    <div class="connection-line"></div>
+                    <div class="connection-center">PROUNIMADI</div>
+                </div>
+
+                <!-- Bloque 2 -->
+                <div class="promotor-card right-card reveal-right">
+                    <h3>EDUCA ED_TECH</h3>
+                    <p>Grupo educador con dos universidades en Miami y Ciudad de México, y acuerdos en toda España.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="counter" data-target="25">0</span>
+                            <p>Años de trayectoria</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="counter" data-target="100000">0</span>
+                            <p>Alumnos anuales</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="counter" data-target="800">0</span>
+                            <p>Profesionales</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. SECCIÓN "ÁREAS DE ESTUDIO" -->
+    <section id="areas" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Áreas de Estudio</h2>
+            <p class="section-desc reveal">Futura oferta académica con implantación progresiva.</p>
+            
+            <div class="filters reveal">
+                <div class="filter-group" id="filter-type">
+                    <button class="filter-btn active" data-filter="all">TODOS</button>
+                    <button class="filter-btn" data-filter="doctorado">DOCTORADOS</button>
+                    <button class="filter-btn" data-filter="grado">GRADOS</button>
+                    <button class="filter-btn" data-filter="master">MÁSTERES</button>
+                </div>
+                <div class="filter-group" id="filter-mode">
+                    <button class="filter-btn active" data-filter="all">TODAS MODALIDADES</button>
+                    <button class="filter-btn" data-filter="online">ONLINE</button>
+                    <button class="filter-btn" data-filter="presencial">PRESENCIAL</button>
+                    <button class="filter-btn" data-filter="ambas">AMBAS</button>
+                </div>
+            </div>
+
+            <div class="studies-grid">
+                <!-- Se inyectarán vía JS para mantener el HTML limpio, pero aquí pongo algunos ejemplos semánticos -->
+                <div class="study-card reveal" data-type="doctorado" data-mode="presencial">
+                    <span class="badge">Presencial</span>
+                    <h4>Ciencias Computacionales: IA y Data Science</h4>
+                    <p>Doctorado</p>
+                </div>
+                <div class="study-card reveal" data-type="grado" data-mode="ambas">
+                    <span class="badge">Online / Presencial</span>
+                    <h4>Matemáticas</h4>
+                    <p>Grado</p>
+                </div>
+                <div class="study-card reveal" data-type="master" data-mode="online">
+                    <span class="badge">Online</span>
+                    <h4>Big Data e Inteligencia Artificial</h4>
+                    <p>Máster</p>
+                </div>
+                 <div class="study-card reveal" data-type="grado" data-mode="presencial">
+                    <span class="badge">Presencial</span>
+                    <h4>Biología</h4>
+                    <p>Grado</p>
+                </div>
+                <!-- Más tarjetas añadidas vía DOM en main.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. SECCIÓN "DOCENTES E INVESTIGADORES" -->
+    <section id="investigacion" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title reveal">Docentes e Investigadores</h2>
+            <p class="section-desc reveal">"Una universidad se construye también desde quienes generan conocimiento."</p>
+            
+            <div class="research-list">
+                <div class="research-item reveal">
+                    <div class="research-num">01</div>
+                    <p>Acceso a programas internacionales de investigación.</p>
+                </div>
+                <div class="research-item reveal">
+                    <div class="research-num">02</div>
+                    <p>Intercambios internacionales con universidades de prestigio.</p>
+                </div>
+                <div class="research-item reveal">
+                    <div class="research-num">03</div>
+                    <p>Grupos de investigación con profesionales destacados internacionalmente.</p>
+                </div>
+                <div class="research-item reveal">
+                    <div class="research-num">04</div>
+                    <p>Desarrollo de un plan de crecimiento profesional.</p>
+                </div>
+                <div class="research-item reveal">
+                    <div class="research-num">05</div>
+                    <p>Fomento de la investigación y publicación científica.</p>
+                </div>
+                <div class="research-item reveal">
+                    <div class="research-num">06</div>
+                    <p>Acceso a congresos y conferencias de prestigio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. SECCIÓN "FUTURO ALUMNADO" -->
+    <section id="alumnado" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Tu futuro empieza con una comunidad</h2>
+            <p class="section-desc reveal">Beneficios de formar parte de nuestra futura Universidad.</p>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card reveal">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Becas de ayuda</h3>
+                    <p>Becas de ayuda a la matrícula para facilitar tu acceso.</p>
+                </div>
+                <div class="benefit-card reveal delay-1">
+                    <i class="fas fa-globe"></i>
+                    <h3>Intercambio</h3>
+                    <p>Becas de intercambio con otras universidades internacionales.</p>
+                </div>
+                <div class="benefit-card reveal delay-2">
+                    <i class="fas fa-users"></i>
+                    <h3>Congresos</h3>
+                    <p>Acceso a congresos y conferencias de prestigio.</p>
+                </div>
+                <div class="benefit-card reveal delay-3">
+                    <i class="fas fa-award"></i>
+                    <h3>Calidad</h3>
+                    <p>Formación de calidad orientada al futuro.</p>
+                </div>
+                <div class="benefit-card reveal delay-4">
+                    <i class="fas fa-heart"></i>
+                    <h3>Experiencia</h3>
+                    <p>Cuidado integral de la experiencia universitaria.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. SECCIÓN "LOS PRINCIPIOS DE UNIMADI" -->
+    <section id="principios" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title reveal">10 principios para una nueva universidad</h2>
+            <p class="section-desc reveal">UNIMADI se concibe como una institución académica moderna, investigadora, social y comprometida con la excelencia, combinando capacidades públicas y privadas.</p>
+            
+            <div class="principles-grid">
+                <!-- Principio 1 -->
+                <div class="principle-card reveal">
+                    <div class="p-num">01</div>
+                    <h3>Investigación generativa</h3>
+                    <p>Generar y enseñar conocimiento nuevo. +50% de inversión sobre la obligada y profesorado de excelencia.</p>
+                </div>
+                <!-- Principio 2 -->
+                <div class="principle-card reveal">
+                    <div class="p-num">02</div>
+                    <h3>Formación de buenos profesionales</h3>
+                    <p>Basada en fundamentos teóricos, aplicación práctica, ética profesional y emprendimiento.</p>
+                </div>
+                <!-- Principio 3 -->
+                <div class="principle-card reveal">
+                    <div class="p-num">03</div>
+                    <h3>Innovación en métodos</h3>
+                    <p>Atención a las tecnologías del conocimiento, IA y comunicación del siglo XXI.</p>
+                </div>
+                <!-- Principio 4 -->
+                <div class="principle-card reveal">
+                    <div class="p-num">04</div>
+                    <h3>Servicio público</h3>
+                    <p>Transferencia, divulgación, comunicación científica y formación permanente.</p>
+                </div>
+                <!-- Principio 5 -->
+                <div class="principle-card reveal">
+                    <div class="p-num">05</div>
+                    <h3>Comunidad integrada</h3>
+                    <p>Ecosistema uniendo al sector Docente, Técnico, Discente y Empresarial.</p>
+                </div>
+                <!-- Principio 6 -->
+                <div class="principle-card reveal">
+                    <div class="p-num">06</div>
+                    <h3>Funciones esenciales</h3>
+                    <p>Ciencia, Educación y Difusión Social como pilares de la institución.</p>
+                </div>
+                <!-- Principio 7 -->
+                <div class="principle-card reveal">
+                    <div class="p-num">07</div>
+                    <h3>Continuidad</h3>
+                    <p>Relación: Maestro → Discípulo → Alumno → Nueva generación.</p>
+                </div>
+                <!-- Principio 8 -->
+                <div class="principle-card reveal">
+                    <div class="p-num">08</div>
+                    <h3>Responsabilidad educadora</h3>
+                    <p>Educación en valores, esfuerzo, solidaridad, y una universidad de "segunda oportunidad".</p>
+                </div>
+                <!-- Principio 9 -->
+                <div class="principle-card reveal">
+                    <div class="p-num">09</div>
+                    <h3>Evaluación</h3>
+                    <p>Autocrítica → Evaluación continua → Externa → Garantía de calidad → Mejora.</p>
+                </div>
+                <!-- Principio 10 -->
+                <div class="principle-card reveal">
+                    <div class="p-num">10</div>
+                    <h3>Ecosistema del conocimiento</h3>
+                    <p>Participación del claustro y personal en el ecosistema, con vocación de mecenazgo promotor.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. EL ECOSISTEMA UNIMADI -->
+    <section id="ecosistema" class="section bg-dark overflow-hidden">
+        <div class="container reveal">
+            <h2 class="section-title text-white">El Ecosistema Académico</h2>
+            <div class="ecosystem-container">
+                <div class="eco-center">UNIMADI</div>
+                <div class="eco-node node-1">PROFESORADO</div>
+                <div class="eco-node node-2">ALUMNADO</div>
+                <div class="eco-node node-3">PERSONAL TÉCNICO</div>
+                <div class="eco-node node-4">ENTIDAD PROMOTORA</div>
+                <!-- SVG lines for connections -->
+                <svg class="eco-lines" width="100%" height="100%">
+                    <line x1="50%" y1="50%" x2="50%" y2="15%" class="eco-line line-1" />
+                    <line x1="50%" y1="50%" x2="85%" y2="50%" class="eco-line line-2" />
+                    <line x1="50%" y1="50%" x2="50%" y2="85%" class="eco-line line-3" />
+                    <line x1="50%" y1="50%" x2="15%" y2="50%" class="eco-line line-4" />
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. SECCIÓN DE VISIÓN DE FUTURO -->
+    <section id="futuro" class="section future-section">
+        <div class="container reveal text-center">
+            <h2 class="future-title">Una universidad para el futuro</h2>
+            <div class="future-words">
+                <span>Investigación</span> &middot; 
+                <span>Innovación</span> &middot; 
+                <span>Formación</span> &middot; 
+                <span>Comunidad</span> &middot; 
+                <span>Sociedad</span>
+            </div>
+            <div class="future-converge">
+                <h3 class="converge-target">UNIMADI</h3>
+                <p>Universidad Madrid Internacional</p>
+            </div>
+            <a href="#contacto" class="btn btn-primary btn-large mt-4">Forma parte del proyecto</a>
+        </div>
+    </section>
+
+    <!-- 14. FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="assets/logo.png" alt="UNIMADI Logo" class="footer-logo">
+                <p><strong>PROUNIMADI</strong><br>Promotora de la Universidad Madrid Internacional</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="#proyecto">Proyecto</a></li>
+                    <li><a href="#areas">Áreas de estudio</a></li>
+                    <li><a href="#investigacion">Investigación</a></li>
+                    <li><a href="#alumnado">Alumnado</a></li>
+                    <li><a href="#principios">Principios</a></li>
+                </ul>
+            </div>
+            <div class="footer-disclaimer">
+                <h4>Aviso Legal</h4>
+                <p>La información contenida en esta página web tiene carácter informativo sobre el proyecto en desarrollo. UNIMADI (Universidad Madrid Internacional) es un proyecto de futura universidad actualmente en fase de promoción, pendiente de los trámites y aprobaciones administrativas correspondientes. No se presenta como una universidad plenamente operativa.</p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; <span id="year"></span> PROUNIMADI. Todos los derechos reservados. Construyendo el futuro.</p>
+        </div>
+    </footer>
+
+    <!-- Botón Volver Arriba -->
+    <button id="scrollTopBtn" aria-label="Volver arriba"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
